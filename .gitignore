@@ -1,0 +1,36 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+
+# --- Editors / OS ---
+.DS_Store
+.vscode/*
+!.vscode/launch.json
+.idea/
+*.swp
+
+# --- Footage and renders ---
+# Input clips and rendered outputs are large; keep them out of the repo.
+*.mp4
+*.mov
+*.MP4
+*.MOV
+*.avi
+*.mkv
+*.m4v
+*.png
+*.jpg
+*.jpeg
+
+# ...except the small sample results shown in the README.
+!still.png
+!vframe.png
+!trails.mp4

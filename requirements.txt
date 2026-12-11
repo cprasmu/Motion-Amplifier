@@ -1,0 +1,12 @@
+# Motion Amplifier - install with:  pip install -r requirements.txt
+numpy>=1.24
+scipy>=1.10
+opencv-python>=4.8
+
+# Optional: only needed for "analyze --plot" (saving the spectrum chart)
+matplotlib>=3.7
+
+# Not installable via pip, but recommended:
+#   - ffmpeg on your PATH (better H.264 MP4 output)
+#   - tkinter for the GUI (bundled with Python on Windows/macOS;
+#     on Linux: sudo apt install python3-tk)
